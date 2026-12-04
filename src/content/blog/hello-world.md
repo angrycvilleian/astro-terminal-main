@@ -5,7 +5,7 @@ pubDate: 2026-07-10
 tags:
   - meta
   - astro
-draft: false
+draft: true
 ---
 
 Welcome. This first post doubles as a short guide to the template.
