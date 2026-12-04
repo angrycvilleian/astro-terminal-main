@@ -6,7 +6,7 @@ tags:
   - retro
   - hardware
 heroImage: ./images/signal.png
-draft: false
+draft: true
 ---
 
 Amber and green monochrome monitors aren't a movie invention — they were

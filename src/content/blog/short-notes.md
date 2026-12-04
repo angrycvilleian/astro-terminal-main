@@ -5,7 +5,7 @@ pubDate: 2026-07-21
 tags:
   - notes
 heroImage: ./images/reactor.png
-draft: false
+draft: true
 ---
 
 Short posts are fine. Notes like this one are good for quick thoughts,
