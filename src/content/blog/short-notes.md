@@ -1,9 +1,11 @@
 ---
-title: 'Short notes work too'
-description: 'An example of a brief note-style post with a cover image.'
+title: Short notes work too
+description: An example of a brief note-style post with a cover image.
 pubDate: 2026-07-21
-tags: ['notes']
-heroImage: './images/reactor.png'
+tags:
+  - notes
+heroImage: ./images/reactor.png
+draft: false
 ---
 
 Short posts are fine. Notes like this one are good for quick thoughts,

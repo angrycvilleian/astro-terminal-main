@@ -42,17 +42,5 @@
   "publishDateField": "",
   "renameOnTitleClick": false,
   "updateModifiedDate": false,
-  "modifiedDateField": "",
-  "customContentTypes": [
-    {
-      "id": "content-type-1796410698361-9zev7enw8",
-      "name": "Blog",
-      "folder": "blog",
-      "template": "---\ntitle: \"{{title}}\"\npubDate: {{date}}\ndescription: \"\"\ntags: []\nheroImage: \"\"\n---\n",
-      "enabled": true,
-      "linkBasePath": "/blog/",
-      "creationMode": "file",
-      "indexFileName": "index"
-    }
-  ]
+  "modifiedDateField": ""
 }

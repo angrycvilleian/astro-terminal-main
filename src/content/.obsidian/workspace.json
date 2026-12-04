@@ -1,21 +1,21 @@
 {
   "main": {
-    "id": "848f0f2eb513d95f",
+    "id": "5324373015726ba8",
     "type": "split",
     "children": [
       {
-        "id": "6263688b728944f5",
+        "id": "01a835787ce277a5",
         "type": "tabs",
         "children": [
           {
-            "id": "2f189f99e631fb37",
+            "id": "23a3fb9baae9341c",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "bases",
               "state": {
                 "file": "_bases/Home.base",
-                "viewName": "Vault CMS Guide"
+                "viewName": "Blog"
               },
               "pinned": true,
               "icon": "lucide-home",
@@ -133,6 +133,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "astro-composer:Edit Astro config": false,
       "switcher:Open quick switcher": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
@@ -145,6 +146,10 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "2f189f99e631fb37",
-  "lastOpenFiles": []
+  "active": "23a3fb9baae9341c",
+  "lastOpenFiles": [
+    "_bases/Home.base",
+    "_GUIDE.md",
+    "blog/short-notes.md"
+  ]
 }

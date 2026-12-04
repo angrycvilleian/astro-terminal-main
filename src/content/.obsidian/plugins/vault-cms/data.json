@@ -54,20 +54,34 @@
     "views": []
   },
   "astroComposerConfig": {
-    "customContentTypes": [],
+    "customContentTypes": [
+      {
+        "id": "content-type-1796410698361-9zev7enw8",
+        "name": "Blog",
+        "folder": "blog",
+        "template": "---\ntitle: \"{{title}}\"\npubDate: {{date}}\ndescription: \"\"\ntags: []\nheroImage: \"\"\n---\n",
+        "enabled": true,
+        "linkBasePath": "/blog/",
+        "creationMode": "file",
+        "indexFileName": "index"
+      }
+    ],
     "defaultTemplate": "",
-    "configFilePath": "",
-    "terminalProjectRootPath": ""
+    "configFilePath": "../../astro.config.mjs",
+    "terminalProjectRootPath": "../..",
+    "showMdxFilesInExplorer": false
   },
   "seoConfig": {
     "titleProperty": "title",
+    "descriptionProperty": "description",
     "scanDirectories": "blog",
     "useFilenameAsTitle": false,
     "useFilenameAsSlug": true,
     "enableMDXSupport": false
   },
   "propertyOverFileName": {
-    "propertyKey": "title"
+    "propertyKey": "title",
+    "enableMdxSupport": false
   },
   "imageManager": {
     "enableRenameOnPaste": true,
@@ -197,7 +211,7 @@
   },
   "homeBase": {
     "homeBaseType": "File",
-    "homeBaseValue": "bases/Home.base",
+    "homeBaseValue": "_bases/Home.base",
     "openOnStartup": true,
     "openViewMode": "default",
     "openMode": "replace-all",
@@ -226,20 +240,28 @@
     "hideReleaseNotes": false,
     "stickyIconReplaceTab": false
   },
-  "explorerFocus": {},
+  "explorerFocus": {
+    "showRightClickMenu": true,
+    "showFileExplorerIcon": true,
+    "focusLevel": "parent",
+    "hideAncestorFolders": false
+  },
   "ignoreConfig": {
     "gitIgnoreConfigured": true,
     "viteIgnoreConfigured": true
   },
   "gitConfig": {
-    "enabled": false,
+    "enabled": true,
     "isPrivate": true,
     "branchName": "main",
-    "autoConfigureObsidianGit": true
+    "autoConfigureObsidianGit": true,
+    "repoName": "astro-terminal-main",
+    "repoDescription": "ErosNet Report"
   },
   "deploymentPlatform": "cloudflare",
   "resolvePublicImages": false,
-  "runWizardOnStartup": true,
-  "wizardCompleted": false,
-  "enableMdxSupport": false
+  "runWizardOnStartup": false,
+  "wizardCompleted": true,
+  "enableMdxSupport": false,
+  "defaultContentTypeId": "content-type-1796410698361-9zev7enw8"
 }

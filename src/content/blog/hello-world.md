@@ -1,8 +1,11 @@
 ---
-title: 'First post: how this template works'
-description: 'A quick tour of the template and how to start writing.'
+title: "First post: how this template works"
+description: A quick tour of the template and how to start writing.
 pubDate: 2026-07-10
-tags: ['meta', 'astro']
+tags:
+  - meta
+  - astro
+draft: false
 ---
 
 Welcome. This first post doubles as a short guide to the template.
