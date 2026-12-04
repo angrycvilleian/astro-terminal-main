@@ -1,13 +1,13 @@
 // Site-wide settings — edit these to make the template your own.
-export const SITE_TITLE = 'ASTRO TERMINAL';
-export const SITE_TAGLINE = 'PERSONAL BLOG // NOTES, ARTICLES, FIELD LOGS';
+export const SITE_TITLE = 'EROSNET REPORT';
+export const SITE_TAGLINE = 'PERSONAL BLOG // NOTES, ARTICLES, FIELD LOGS FROM THE VOID';
 export const SITE_DESCRIPTION =
   'A personal blog with a retro terminal look: notes, articles and field logs.';
 export const SITE_VERSION = '0.0.1';
 
 // Fictional terminal manufacturer, shown on the boot screen, the 404 page
 // and the private-mode gate.
-export const SITE_VENDOR = 'ORBITEC SYSTEMS';
+export const SITE_VENDOR = 'ROCICORP';
 export const SITE_SYSTEM = 'DATALINK';
 export const SITE_MODEL = 'OTX-1200';
 
