@@ -23,18 +23,18 @@
             }
           },
           {
-            "id": "de64c118097fb72c",
+            "id": "7697a9c76ea87c12",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "blog/this-is-a-test.md",
+                "file": "blog/repost-the-watchers-how-openai-the-us-government-and-persona-built-an-identity-surveillance-machine-that-files-reports-on-you-to-the-feds.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "this-is-a-test"
+              "title": "repost-the-watchers-how-openai-the-us-government-and-persona-built-an-identity-surveillance-machine-that-files-reports-on-you-to-the-feds"
             }
           }
         ],
@@ -162,11 +162,15 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "de64c118097fb72c",
+  "active": "7697a9c76ea87c12",
   "lastOpenFiles": [
-    "blog/short-notes.md",
-    "blog/this-is-a-test.md",
+    "blog/attachments/panopticon.png",
+    "blog/attachments",
+    "blog/hello-world.md",
     "_bases/Home.base",
+    "blog/repost-the-watchers-how-openai-the-us-government-and-persona-built-an-identity-surveillance-machine-that-files-reports-on-you-to-the-feds.md",
+    "blog/this-is-a-test.md",
+    "blog/short-notes.md",
     "_GUIDE.md"
   ]
 }
