@@ -26,13 +26,15 @@
             "id": "7697a9c76ea87c12",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "_bases/Home.base",
-                "viewName": "Blog"
+                "file": "blog/repost-neo-luddites.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
               },
-              "icon": "lucide-home",
-              "title": "Home"
+              "icon": "lucide-file",
+              "title": "repost-neo-luddites"
             }
           }
         ],
@@ -162,17 +164,29 @@
   },
   "active": "7697a9c76ea87c12",
   "lastOpenFiles": [
+    "blog/images/luddites.png",
     "blog/repost-the-watchers-pt2.md",
-    "blog/attachments/panopticon2-1.png",
+    "blog/images/luddites.md",
+    "blog/images/attachments/luddites.png",
+    "blog/images/attachments",
+    "blog/repost-neo-luddites.md",
+    "draft/others/Cynicism is a luxury; hope is a necessity.md",
+    "draft/others/Progress Without Disruption.md",
     "blog/repost-the-watchers-pt-1.md",
-    "blog/attachments/panopticon2.png",
+    "blog/hello-world.md",
+    "blog/images/map.png",
+    "draft/others",
+    "draft/me",
+    "draft",
+    "blog/images/reactor.png",
     "_bases/Home.base",
+    "blog/short-notes.md",
+    "blog/attachments/panopticon2-1.png",
+    "blog/attachments/panopticon2.png",
     "blog/repost-the-watchers-how-openai-the-us-government-and-persona-built-an-identity-surveillance-machine-that-files-reports-on-you-to-the-feds.md",
     "blog/attachments/panopticon.png",
     "blog/attachments",
-    "blog/hello-world.md",
     "blog/this-is-a-test.md",
-    "blog/short-notes.md",
     "_GUIDE.md"
   ]
 }
