@@ -4,7 +4,6 @@ pubDate: 2026-12-06
 description: ""
 tags:
   - tech
-heroImage:
 author: Kirkpatrick Sale
 OriginUrl: https://theanarchistlibrary.org/library/kirkpatrick-sale-crow-s-nest-distribution-neo-luddites-and-lessons-from-the-luddites
 aliases:
