@@ -4,12 +4,13 @@ pubDate: 2026-12-06
 description: ""
 tags:
   - tech
-heroImage: "[[images/luddites.png]]"
+heroImage:
 author: Kirkpatrick Sale
 OriginUrl: https://theanarchistlibrary.org/library/kirkpatrick-sale-crow-s-nest-distribution-neo-luddites-and-lessons-from-the-luddites
 aliases:
   - neo-luddites
 ---
+![luddites](attachments/luddites.png)
 IN MARCH 1990, a New Mexico psychologist named Chellis Glendinning published "Notes toward a Neo-Luddite manifesto," an attempt to give legitimacy to those who in one way or another are troubled by, and resistant to, the technology of the second Industrial Revolution, and to prepare the ground for a statement that would articulate their critique and goals.
 
 "Neo-Luddites have the courage to gaze at the full catastrophe of our century," she began, which is that "the technologies created and disseminated by modem Western societies are out of control and desecrating the fragile fabric of life on Earth." And to underscore the link of present with past, she added, "Like the early Luddites, we too are a desperate people seeking to protect the livelihoods, communities, and families we love, which lie on the verge of destruction."
