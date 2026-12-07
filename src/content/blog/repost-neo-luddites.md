@@ -1,5 +1,5 @@
 ---
-title: Neo-Luddites
+title: "[Repost] Neo-Luddites"
 pubDate: 2026-12-06
 description: ""
 tags:
