@@ -28,13 +28,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "blog/repost-neo-luddites.md",
+                "file": "blog/repost-the-watchers-pt-1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "repost-neo-luddites"
+              "title": "repost-the-watchers-pt-1"
             }
           }
         ],
@@ -164,11 +164,16 @@
   },
   "active": "7697a9c76ea87c12",
   "lastOpenFiles": [
-    "blog/repost-the-watchers-how-openai-the-us-government-and-persona-built-an-identity-surveillance-machine-that-files-reports-on-you-to-the-feds.md",
+    "blog/3rd Age of Sail.md",
+    "blog/Untitled.md",
+    "blog/images/luddites.png",
+    "blog/images/signal.png",
+    "blog/images/reactor.png",
+    "blog/images/map.png",
     "blog/repost-neo-luddites.md",
+    "blog/repost-the-watchers-how-openai-the-us-government-and-persona-built-an-identity-surveillance-machine-that-files-reports-on-you-to-the-feds.md",
     "_bases/Home.base",
     "blog/attachments/luddites.png",
-    "blog/images/luddites.png",
     "blog/repost-the-watchers-pt2.md",
     "blog/images/luddites.md",
     "blog/images/attachments/luddites.png",
@@ -177,11 +182,9 @@
     "draft/others/Progress Without Disruption.md",
     "blog/repost-the-watchers-pt-1.md",
     "blog/hello-world.md",
-    "blog/images/map.png",
     "draft/others",
     "draft/me",
     "draft",
-    "blog/images/reactor.png",
     "blog/short-notes.md",
     "blog/attachments/panopticon2-1.png",
     "blog/attachments/panopticon2.png",
