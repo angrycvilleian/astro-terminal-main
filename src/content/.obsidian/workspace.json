@@ -28,13 +28,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "draft/me/3rd Age of Sail.md",
+                "file": "draft/others/Progress Without Disruption.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "3rd Age of Sail"
+              "title": "Progress Without Disruption"
             }
           }
         ],
@@ -162,7 +162,7 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "15246bc4a4d186e1",
+  "active": "7697a9c76ea87c12",
   "lastOpenFiles": [
     "_bases/Home.base",
     "draft/me/3rd Age of Sail.md",
